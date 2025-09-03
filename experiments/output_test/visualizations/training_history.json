@@ -1,0 +1,9 @@
+{
+  "steps": [],
+  "train_losses": [],
+  "eval_steps": [],
+  "eval_losses": [],
+  "eval_accuracies": [],
+  "lr_steps": [],
+  "lr_history": []
+}
